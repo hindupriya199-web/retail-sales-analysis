@@ -120,9 +120,10 @@ The project provides practical experience with SQL concepts used in data analysi
 - **MySQL** – Relational database management.
 - **MySQL Workbench** – Writing and executing SQL queries.
 
+
 ## 📂 Project Files
 
-The repository contains the SQL script used to perform the retail sales analysis.
+- 📄 **SQL Analysis Script:** [View SQL Queries](retail_sales_analysis.sql)
 
 - 📄 **SQL Script:** Contains queries for customer analysis, product performance, category analysis, and sales analysis.
 
